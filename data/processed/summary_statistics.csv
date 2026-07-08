@@ -1,0 +1,3 @@
+gender,n,completeness_mean,completeness_median,statement_count_mean,statement_count_median,sitelink_count_mean,sitelink_count_median,has_image_share,has_award_share,has_height_share,pageviews_mean,pageviews_median,pageviews_log_mean,family_private_share,private_section_share,family_terms_article_share,wikidata_family_claim_share,article_available_share,pageviews_available_share
+männlich,100,99.8,100.0,65.09,53.0,40.36,33.0,0.9,0.17,0.9,22799.54,1028.5,7.1979775082576705,0.5,0.23,0.43,0.22,1.0,1.0
+weiblich,100,98.0,100.0,44.8,42.0,20.14,18.0,0.79,0.27,0.87,7143.28,527.5,6.790855154349614,0.4,0.17,0.32,0.07,1.0,1.0

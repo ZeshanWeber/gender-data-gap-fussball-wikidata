@@ -1,0 +1,6 @@
+hypothesis,description,indicator,female_value,male_value,difference_male_minus_female,test,test_statistic,p_value
+H1,H1a: Männer-Einträge weisen mehr Wikidata-Statements auf.,statement_count,42.0,53.0,11.0,Mann-Whitney-U,3148.5,6.075411829961209e-06
+H1,H1b: Männer-Einträge sind in mehr Wikimedia-Sprachversionen verlinkt.,sitelink_count,18.0,33.0,15.0,Mann-Whitney-U,2627.5,6.723776913759593e-09
+H1,H1c ergänzend: Männer-Einträge haben vollständigere Basisdaten.,completeness_score,100.0,100.0,0.0,Mann-Whitney-U,4748.5,0.05406341657322818
+H2,Artikel zu Männern erhalten mehr Seitenaufrufe.,pageviews_total_2025_median,527.5,1028.5,501.0,Mann-Whitney-U,4580.5,0.30593723040729903
+H3,Artikel unterscheiden sich im Anteil von Familien-/Privatbezug.,family_private_any_share,0.4,0.5,0.09999999999999998,Chi-Quadrat-Test,1.6363636363636362,0.20082512269514174
